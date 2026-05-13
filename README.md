@@ -2,7 +2,6 @@
 
 Open source agent for monitoring camera systems using Vultr and Gemini.
 
-
 ## Dependencies
 
 For locally running the CamBot server, you just need podman.
